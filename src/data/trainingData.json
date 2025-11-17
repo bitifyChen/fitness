@@ -1,0 +1,206 @@
+[
+  {
+    "name": "週二",
+    "items": [
+      {
+        "part": "胸",
+        "group": "上胸啟動",
+        "title": "啞鈴上斜臥推",
+        "weight": "5–10 kg",
+        "time": "1:35"
+      },
+      {
+        "part": "胸",
+        "group": "中下胸主訓",
+        "title": "啞鈴臥推",
+        "weight": "7.5–12.5 kg",
+        "time": "0:59"
+      },
+      {
+        "part": "胸",
+        "group": "中下胸主訓",
+        "title": "CABLE夾胸（中位）",
+        "weight": "1–3 pic",
+        "time": "2:03"
+      },
+      {
+        "part": "胸",
+        "group": "上胸主訓",
+        "title": "機械式上斜臥推",
+        "weight": "1–3 pic",
+        "time": "1:32"
+      },
+      {
+        "part": "肩",
+        "group": "前束",
+        "title": "坐姿啞鈴肩推",
+        "weight": "5–10 kg",
+        "time": "5:52"
+      },
+      {
+        "part": "肩",
+        "group": "中束",
+        "title": "啞鈴側平舉",
+        "weight": "3–6 kg",
+        "time": "6:07"
+      },
+      {
+        "part": "肩",
+        "group": "後束",
+        "title": "啞鈴俯臥飛鳥",
+        "weight": "2–4 kg",
+        "time": "6:14"
+      },
+      {
+        "part": "三頭",
+        "group": "外側",
+        "title": "CABLE下壓（繩索）",
+        "weight": "1–3 pic",
+        "time": "6:34"
+      },
+      {
+        "part": "三頭",
+        "group": "長頭",
+        "title": "CABLE過頭屈伸",
+        "weight": "1–2 pic",
+        "time": "6:30"
+      }
+    ]
+  },
+  {
+    "name": "週六",
+    "items": [
+      {
+        "part": "背",
+        "group": "後束啟動肩胛",
+        "title": "CABLE面拉",
+        "weight": "1–2 pic",
+        "time": "6:21"
+      },
+      {
+        "part": "背",
+        "group": "背闊主訓",
+        "title": "滑輪下拉（Lat Pulldown）",
+        "weight": "15–35 kg",
+        "time": "7:31"
+      },
+      {
+        "part": "背",
+        "group": "背闊＋中背",
+        "title": "坐姿CABLE划船",
+        "weight": "10–30 kg",
+        "time": "7:41"
+      },
+      {
+        "part": "背",
+        "group": "中背強化",
+        "title": "槓鈴划船 或 啞鈴划船",
+        "weight": "5–10 kg",
+        "time": "7:35"
+      },
+      {
+        "part": "二頭",
+        "group": "短頭（外側）",
+        "title": "CABLE彎舉",
+        "weight": "1–2 pic",
+        "time": "2:29"
+      },
+      {
+        "part": "二頭",
+        "group": "長頭（內側）",
+        "title": "啞鈴垂式彎舉",
+        "weight": "5–7.5 kg",
+        "time": "2:53"
+      },
+      {
+        "part": "腹",
+        "group": "上腹",
+        "title": "仰臥捲腹",
+        "weight": "自重",
+        "time": "8:08"
+      },
+      {
+        "part": "腹",
+        "group": "下腹",
+        "title": "下腹抬腿",
+        "weight": "自重",
+        "time": "8:11"
+      },
+      {
+        "part": "腹",
+        "group": "側腹",
+        "title": "側腹抬腿",
+        "weight": "自重",
+        "time": "8:14"
+      }
+    ]
+  },
+  {
+    "name": "週日",
+    "items": [
+      {
+        "part": "腿＋臀",
+        "group": "臀部啟動",
+        "title": "站姿 CABLE 腿後屈伸（臀後側啟動）",
+        "weight": "1–2 pic",
+        "time": "4:49"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "股四頭主訓",
+        "title": "腿推機 Leg Press",
+        "weight": "30–60 kg",
+        "time": "4:12"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "股四頭",
+        "title": "膝伸機 Leg Extension",
+        "weight": "10–25 kg",
+        "time": "4:25"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "臀＋腿",
+        "title": "後腳抬高蹲（Bulgarian Split Squat）",
+        "weight": "自重～5kg",
+        "time": "4:19"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "臀主訓",
+        "title": "槓鈴臀推 Hip Thrust",
+        "weight": "槓＋10–20kg",
+        "time": "4:55"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "腿後側主訓",
+        "title": "俯臥膝屈機（Leg Curl）",
+        "weight": "10–20 kg",
+        "time": "4:41"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "臀後側｜腿後側",
+        "title": "羅馬尼亞硬舉 RDL（啞鈴或槓鈴）",
+        "weight": "10–20kg 啞鈴 / 槓 30–50kg",
+        "time": "4:46"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "臀外側",
+        "title": "機械坐姿腿外展",
+        "weight": "20–30 kg",
+        "time": "4:51"
+      },
+      {
+        "part": "腿＋臀",
+        "group": "小腿",
+        "title": "站立提踵",
+        "weight": "自重～10kg",
+        "time": "4:49"
+      }
+    ]
+  }
+]

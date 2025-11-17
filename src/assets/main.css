@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #3e56d5;
+}
+#app {
+  max-width: 920px;
+  margin: 0 auto;
+  font-weight: normal;
+  background-color: var(--main-bg-color);
+}
+
+:root {
+  --main-primary-color: #3e56d5;
+  --main-sub-color: #ffc940;
+  --main-gray-color: #e7e7e7;
+
+  --main-dark-color: #4894fe;
+  --main-rise-color: #d75455;
+  --main-fall-color: #24936e;
+  --main-bg-color: #ffffff;
+  --main-bg-sub-color: #fafafa;
+  --main-bg-light-color: #676f9d;
+  --van-primary-color: var(--main-primary-color) !important;
+  --el-color-primary: var(--main-primary-color) !important;
+
+  --text-main-color: #0d1b34;
+  --text-secondary-color: #8696bb;
+  --text-notice-color: #feb052;
+
+  --form-bg-color: #fafafa;
+  --form-text-color: #8696bb;
+  --form-btn-bg-color: var(--main-primary-color);
+  --form-btn-text-color: #fafafa;
+}
