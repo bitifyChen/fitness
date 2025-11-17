@@ -1,0 +1,1 @@
+import{_ as o,o as s,c as t,a as c,b as a,r}from"./index-y3QwkZ6-.js";const _={},n={class:"main"},d={class:"w-full"};function i(l,f){const e=r("router-view");return s(),t("div",n,[c("div",d,[a(e)])])}const p=o(_,[["render",i],["__scopeId","data-v-8b48f19e"]]);export{p as default};
